@@ -1,6 +1,6 @@
 cask "wink" do
-  version "1.1.0"
-  sha256 "588a80ffce960ba16b0899abdbc21bc9d5e5d97a7487931548e8073c5ad66cba"
+  version "1.1.1"
+  sha256 "e89438d302963e31abe6bec63621a973d43b2be01056af7613905fd6cba99bb2"
 
   url "https://runwink.link/downloads/Wink-#{version}-arm64.dmg"
   name "Wink"
