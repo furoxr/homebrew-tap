@@ -1,6 +1,6 @@
 cask "wink" do
-  version "1.4.0"
-  sha256 "219c03a83225421ec6c647ce2a14372bd10cfa132e4ee87b5e5a46fcff2217fa"
+  version "1.5.0"
+  sha256 "deb5f69c4dacd883ef3c4ebe90ea3f19063c3d3c2f7a04df41c2c4f86f319a33"
 
   url "https://runwink.link/downloads/Wink-#{version}-arm64.dmg"
   name "Wink"
@@ -17,6 +17,7 @@ cask "wink" do
   depends_on macos: :ventura
 
   app "Wink.app"
+  binary "#{appdir}/Wink.app/Contents/Helpers/wink"
 
   uninstall quit: "com.nada.wink"
 
